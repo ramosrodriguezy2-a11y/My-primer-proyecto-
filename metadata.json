@@ -1,0 +1,5 @@
+{
+  "name": "CommuteCast",
+  "description": "Personalized audio summaries of news articles for your daily commute.",
+  "requestFramePermissions": []
+}
